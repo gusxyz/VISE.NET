@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../VISE.NET.Interop/VISE.NET.Interop.csproj" />
+    <InternalsVisibleTo Include="VISE.NET.Host.Managed" />
+    <InternalsVisibleTo Include="VISE.NET.Tests" />
+  </ItemGroup>
+</Project>

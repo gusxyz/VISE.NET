@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/examples/" />
+  <Folder Name="/examples/HelloWorld/">
+    <Project Path="examples/HelloWorld/Vise.Examples.HelloWorld.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/VISE.NET.Tests/VISE.NET.Tests.csproj" />
+  </Folder>
+  <Project Path="VISE.NET.Host.Managed/VISE.NET.Host.Managed.csproj" />
+  <Project Path="VISE.NET.Interop/VISE.NET.Interop.csproj" />
+  <Project Path="VISE.NET.SDK/VISE.NET.SDK.csproj" />
+</Solution>
