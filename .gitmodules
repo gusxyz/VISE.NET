@@ -1,0 +1,3 @@
+[submodule "VISE"]
+	path = VISE
+	url = https://github.com/letilav0/VISE.git
